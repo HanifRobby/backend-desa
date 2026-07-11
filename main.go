@@ -2,6 +2,7 @@ package main
 
 import (
 	"santrikoding/backend-desa/config"
+	"santrikoding/backend-desa/database"
 
 	"github.com/gin-gonic/gin"
 )
@@ -10,10 +11,13 @@ func main() {
 	// Load config .env
 	config.LoadEnv()
 
+	// Inisialisasi database
+	database.InitDB()
+
 	// Inisialisasi Gin
 	router := gin.Default()
 
-	// Mmebuat route dengan method GIN
+	// Membuat route dengan method GIN
 	router.GET("/", func(ctx *gin.Context) {
 		// return response JSON
 		ctx.JSON(200, gin.H{
