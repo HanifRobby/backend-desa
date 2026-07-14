@@ -1,8 +1,8 @@
 package models
 
-import {
+import (
 	"time"
-}
+)
 
 type Role struct {
 	Id          uint         `json:"id" gorm:"primaryKey"`

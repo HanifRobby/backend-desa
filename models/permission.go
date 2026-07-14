@@ -1,8 +1,8 @@
 package models
 
-import {
+import (
 	"time"
-}
+)
 
 type Permission struct {
 	Id			uint		`json:"id" gorm:"primaryKey"`

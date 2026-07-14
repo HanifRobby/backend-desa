@@ -1,9 +1,8 @@
 package models
 
-import {
+import (
 	"time"
-
-}
+)
 
 type Category struct {
 	Id        uint      `json:"id" gorm:"primaryKey"`
