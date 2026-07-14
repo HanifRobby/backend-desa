@@ -3,6 +3,7 @@ package main
 import (
 	"santrikoding/backend-desa/config"
 	"santrikoding/backend-desa/database"
+	"santrikoding/backend-desa/database/seeders"
 
 	"github.com/gin-gonic/gin"
 )
@@ -13,6 +14,9 @@ func main() {
 
 	// Inisialisasi database
 	database.InitDB()
+
+	// Run seeders
+	seeders.Seed()
 
 	// Inisialisasi Gin
 	router := gin.Default()
