@@ -1,9 +1,10 @@
 package middlewares
 
 import (
-	"net/http"                         // Untuk membuat response HTTP
-	"santrikoding/backend-desa/config" // Mengambil config dari file .env
-	"strings"                          // Untuk manipulasi string
+	"net/http" // Untuk membuat response HTTP
+	"strings"  // Untuk manipulasi string
+
+	"github.com/HanifRobby/backend-desa/config" // Mengambil config dari file .env
 
 	"github.com/gin-gonic/gin"     // Framework GIN untuk HTTP routing
 	"github.com/golang-jwt/jwt/v5" // Library JWT untuk membuat dan memverifikasi token

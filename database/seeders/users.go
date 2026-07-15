@@ -1,7 +1,7 @@
 package seeders
 
 import (
-	"santrikoding/backend-desa/models"
+	"github.com/HanifRobby/backend-desa/models"
 
 	"golang.org/x/crypto/bcrypt"
 	"gorm.io/gorm"

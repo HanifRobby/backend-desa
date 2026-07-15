@@ -1,12 +1,12 @@
 package seeders
 
 import (
-	"santrikoding/backend-desa/models"
+	"github.com/HanifRobby/backend-desa/models"
 
 	"gorm.io/gorm"
 )
 
-func SeedPermissions(db *gorm.DB)  {
+func SeedPermissions(db *gorm.DB) {
 	permissions := []models.Permission{
 
 		{Name: "dashboard-index"},

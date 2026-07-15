@@ -3,8 +3,9 @@ package database
 import (
 	"fmt"
 	"log"
-	"santrikoding/backend-desa/config"
-	"santrikoding/backend-desa/models"
+
+	"github.com/HanifRobby/backend-desa/config"
+	"github.com/HanifRobby/backend-desa/models"
 
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"

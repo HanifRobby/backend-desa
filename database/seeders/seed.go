@@ -2,10 +2,11 @@ package seeders
 
 import (
 	"log"
-	"santrikoding/backend-desa/database"
+
+	"github.com/HanifRobby/backend-desa/database"
 )
 
-func Seed()  {
+func Seed() {
 	db := database.DB
 	log.Println("Running database seeders...")
 

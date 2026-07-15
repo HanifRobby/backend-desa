@@ -1,9 +1,9 @@
 package main
 
 import (
-	"santrikoding/backend-desa/config"
-	"santrikoding/backend-desa/database"
-	"santrikoding/backend-desa/database/seeders"
+	"github.com/HanifRobby/backend-desa/config"
+	"github.com/HanifRobby/backend-desa/database"
+	"github.com/HanifRobby/backend-desa/database/seeders"
 
 	"github.com/gin-gonic/gin"
 )
