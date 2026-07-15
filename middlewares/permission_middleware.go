@@ -2,8 +2,9 @@ package middlewares
 
 import (
 	"net/http"
-	"santrikoding/backend-desa/database"
-	"santrikoding/backend-desa/models"
+
+	"github.com/HanifRobby/backend-desa/database"
+	"github.com/HanifRobby/backend-desa/models"
 
 	"github.com/gin-gonic/gin"
 )
